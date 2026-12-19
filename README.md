@@ -33,3 +33,15 @@ Outputs are created under `evidence/<run-id>/`:
 To use a real model, replace `FixtureModel` with an approved adapter and retain the relevant security, privacy, retention, monitoring, and independent-review controls.
 
 Sources: [Federal Reserve SR 26-2](https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm) and [revised guidance](https://www.federalreserve.gov/frrs/guidance/supervisory-guidance-on-model-risk-management.htm).
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["risk-validation-SR-26-2-US"]
+    root --> n0["harness/ (4 files): Project file"]
+    root --> n1["config/ (1 files): Configuration files"]
+    root --> n2["data/ (1 files): Datasets"]
+```
